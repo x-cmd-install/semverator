@@ -31,7 +31,7 @@ Total: **1,458** lines of code across **25** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.0` (2026-08-06)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **1,458** lines of code across **25** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 120 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 271
+- **Releases**: 24 · **Merged PRs**: 120 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 272
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 4 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-09 | 0 | 5 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-09 | 0 | 8 | 0 | 0 | 0 | 10 |
-| last180d | 2026-06-11 | 2 | 31 | 0 | 0 | 0 | 34 |
-| 360d | 2025-12-13 | 2 | 50 | 0 | 0 | 0 | 52 |
-| last720d | 2024-12-18 | 9 | 115 | 0 | 2 | 0 | 233 |
+| 30d | 2026-11-09 | 0 | 4 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-10 | 0 | 5 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-10 | 0 | 8 | 0 | 0 | 0 | 11 |
+| last180d | 2026-06-12 | 2 | 31 | 0 | 0 | 0 | 35 |
+| 360d | 2025-12-14 | 2 | 50 | 0 | 0 | 0 | 53 |
+| last720d | 2024-12-19 | 9 | 115 | 0 | 2 | 0 | 234 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for semverator lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:21:11Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:31:28Z._
