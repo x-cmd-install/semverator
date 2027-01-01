@@ -46,12 +46,12 @@ Total: **1,458** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 2 | 0 | 0 | 0 | 4 |
-| last60d | 2026-11-01 | 0 | 6 | 0 | 0 | 0 | 8 |
-| 90d | 2026-10-02 | 0 | 8 | 0 | 0 | 0 | 10 |
-| last180d | 2026-07-04 | 2 | 29 | 0 | 0 | 0 | 30 |
-| 360d | 2026-01-05 | 2 | 48 | 0 | 0 | 0 | 53 |
-| last720d | 2025-01-10 | 4 | 105 | 0 | 2 | 0 | 214 |
+| 30d | 2026-12-02 | 0 | 2 | 0 | 0 | 0 | 4 |
+| last60d | 2026-11-02 | 0 | 6 | 0 | 0 | 0 | 8 |
+| 90d | 2026-10-03 | 0 | 8 | 0 | 0 | 0 | 10 |
+| last180d | 2026-07-05 | 2 | 27 | 0 | 0 | 0 | 30 |
+| 360d | 2026-01-06 | 2 | 48 | 0 | 0 | 0 | 53 |
+| last720d | 2025-01-11 | 4 | 105 | 0 | 2 | 0 | 198 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for semverator lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:08:28Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:31:55Z._
